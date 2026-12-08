@@ -1,0 +1,17 @@
+{% assign repo_parts = include.repository.repo | split: '/' %}
+<div class="col mb-4">
+  <a href="https://github.com/{{ include.repository.repo }}" class="text-decoration-none">
+    <div class="card h-100 hoverable">
+      <div class="card-body">
+        <h5 class="card-title"><i class="fa-brands fa-github"></i> {{ repo_parts[1] }}</h5>
+        <p class="card-text text-muted small">{{ repo_parts[0] }}</p>
+        {% if include.repository.description %}
+          <p class="card-text">{{ include.repository.description }}</p>
+        {% endif %}
+        {% if include.repository.language %}
+          <p class="card-text small"><i class="fa-solid fa-code"></i> {{ include.repository.language }}</p>
+        {% endif %}
+      </div>
+    </div>
+  </a>
+</div>
