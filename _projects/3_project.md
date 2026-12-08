@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Ancient Partnerships and Microbial Loss
+title: Ancient Microbial Partnerships
 description:
-img: assets/img/projects/RodentCodiv_Fig2.png
+img: assets/img/projects/Rodent_codiv.png
 importance: 2
 category: microbiome
 related_publications: true
