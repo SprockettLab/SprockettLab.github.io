@@ -27,20 +27,20 @@ profiles:
       <p>Laboratory Manager</p>
 
   - align: right
-    image: Feldmann_pic.jpeg
-    content: about_Feldmann.md
-    image_circular: True # crops the image to make it circular
-    more_info: >
-      <p>Mac Feldmann</p>
-      <p>READDIE Postbaccalaureate Research Scholar</p>
-
-  - align: left
     image: Olson_pic.jpg
     content: about_Olson.md
     image_circular: True # crops the image to make it circular
     more_info: >
       <p>Noah Olson</p>
       <p>Biomedical Research Masters Student</p>
+
+  - align: left
+    image: Feldmann_pic.jpeg
+    content: about_Feldmann.md
+    image_circular: True # crops the image to make it circular
+    more_info: >
+      <p>Mac Feldmann</p>
+      <p>READDIE Postbaccalaureate Research Scholar</p>
 
   - align: right
     image: Arnold_pic.jpeg
@@ -59,6 +59,13 @@ profiles:
       <p>Wake Forest University Undergraduate</p>
 ---
 
+<p class="post-description">Former Sprockett Lab Members</p>
+
+## Lab Alumni
+
+- Alayna Lisbon, Biomedical Science Masters Student (2026)
+- Toni Tantioco, Biomedical Research Masters Student (2026)
+
 ## Rotation Students
 
 - Juliana Lawandos (Fall 2025)
@@ -66,8 +73,3 @@ profiles:
 - Elizabeth Molchan (Spring 2026)
 - Lauren Patterson (Fall 2026)
 - Alex Clifford (Spring 2027)
-
-## Lab Alumni
-
-- Toni Tantioco, Biomedical Research Masters Student
-- Alayna Lisbon, Biomedical Science Masters Student
