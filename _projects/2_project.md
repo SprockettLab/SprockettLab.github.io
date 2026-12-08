@@ -1,13 +1,15 @@
 ---
 layout: page
-title: Social Microbiome Transmission
+title: Social Transmission of the Microbiome
 description:
 img: assets/img/projects/enclosures.jpg
-importance: 1
+importance: 3
 category: microbiome
 related_publications: true
 ---
 
-> _Exploring how microbes transmit through natural social networks._
+> _Microbes move between hosts that live together. We study social networks as transmission networks._
 
-Microbes are not only shaped by diet and environment but also by social interactions. Close contact between individuals provides opportunities for microbial exchange, influencing both community composition and resilience. To study this process, we use “rewilded” mice -- laboratory animals reared in semi-natural outdoor enclosures -- where they engage in natural social behaviors and encounter diverse environmental microbes {% cite vogt2024female %}. This system allows us to track how social networks influence microbial transmission, revealing the ecological and evolutionary consequences of living in groups. Understanding these dynamics helps us connect microbiome variation to social interactions, with implications for both animal populations and human health.
+Microbes do not arrive only with food. They pass between individuals who share space, groom one another, compete and raise young together, which makes a social group a route of microbial exchange as much as an ecological one.
+
+Studying this requires animals behaving as they would outside a cage, so we work with rewilded mice: laboratory animals living in large outdoor enclosures where they forage, establish territories and form social groups, while remaining individually trackable {% cite vogt2024female %}. This lets us watch social structure and microbial sharing change together rather than inferring one from the other. We are interested in which members of the gut community actually spread through contact and which do not, and in what that difference means for how fast a population's microbiome can shift when its social world changes.

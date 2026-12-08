@@ -1,13 +1,15 @@
 ---
 layout: page
-title: Microbiome Assembly in Early Life
+title: Early-Life Assembly and Maternal Transmission
 description:
-img: assets/img/projects/Tsimane_Fig4.png
+img: assets/img/projects/Vervet_with_baby.jpg
 importance: 1
 category: microbiome
 related_publications: true
 ---
 
-> _Uncovering how infant gut communities take shape, and why microbiome assembly in early-life matters for lifelong health._
+> _How infant gut communities take shape, and why the first months set a trajectory that lasts._
 
-The earliest stages of life are a critical window for microbiome development, when microbial communities colonize the infant gut and establish long-lasting ecological relationships. Perturbations during this period—such as antibiotic exposure, diet shifts, or delivery mode—can have profound consequences for immune maturation and metabolic health. Our lab investigates how microbial communities assemble during this formative stage, using longitudinal sampling, ecological modeling, and experimental manipulations to uncover the principles that govern early-life microbiome stability. By integrating host physiology with microbial ecology, we aim to identify the key drivers of healthy microbiome assembly and the vulnerabilities that may predispose individuals to disease later in life {% cite sprockett2020microbiota %}.
+Every generation assembles its gut microbiome from scratch. Infants begin with almost no community of their own, acquire microbes from their mothers and their surroundings, and within a few years arrive at something resembling an adult gut. Which microbes establish during that window, and in what order they arrive, constrains the community that follows {% cite sprockett2018role %}.
+
+We study this process where it can actually be followed. In pedigreed vervet monkeys, mothers and infants can be sampled repeatedly from birth onward while diet, housing and social group are known, which is not possible in human cohorts; in people, we study assembly as it plays out against real variation in diet, environment and medical exposure {% cite sprockett2020microbiota %}. By reconstructing bacterial genomes rather than counting species, we can ask which maternal strains take hold in an infant, which of them persist, and what distinguishes the ones that last.

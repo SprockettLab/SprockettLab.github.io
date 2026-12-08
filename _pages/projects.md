@@ -2,10 +2,9 @@
 layout: page
 title: Projects
 permalink: /projects/
-description:
+description: How gut microbial communities assemble, transmit between hosts, and change over time.
 nav: true
 nav_order: 3
-display_categories: [microbiome, data]
 horizontal: false
 ---
 
