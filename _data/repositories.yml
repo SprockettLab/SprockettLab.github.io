@@ -1,8 +1,11 @@
-github_users:
-  - DanielSprockett
-
-repo_description_lines_max: 3
+# Repositories listed on the Code page (/repositories/).
+# Cards are drawn by the site itself; nothing is fetched from external services.
+# repo: owner/name on GitHub. description and language are shown as written here.
 
 github_repos:
-  - DanielSprockett/sn-mg-pipeline
-  - DanielSprockett/CU01_Local_Adaptation
+  - repo: SprockettLab/MAGmaker
+    description: The point of MAGmaker is to...uh, make MAGs.
+    language: Python
+  - repo: SprockettLab/codiv
+    description: "Host-microbe codiversification analysis in R: multi-method phylogenetic scans (Hommola, PACo, ParaFit)"
+    language: R
