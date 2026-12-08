@@ -68,8 +68,8 @@ profiles:
 
 ## Rotation Students
 
-- Juliana Lawandos (Fall 2025)
-- Samayeta Tuli (Winter 2025)
-- Elizabeth Molchan (Spring 2026)
-- Lauren Patterson (Fall 2026)
 - Alex Clifford (Spring 2027)
+- Lauren Patterson (Fall 2026)
+- Elizabeth Molchan (Spring 2026)
+- Samayeta Tuli (Winter 2025)
+- Juliana Lawandos (Fall 2025)
