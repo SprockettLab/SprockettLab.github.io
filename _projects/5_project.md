@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Host Physiology and the Microbial Niche
+title: Microbiome-Genotype-Diet Interactions
 description:
 img: assets/img/projects/Vervet_eating.jpg
 importance: 5
