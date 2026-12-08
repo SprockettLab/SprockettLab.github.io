@@ -27,46 +27,22 @@ profiles:
       <p>Laboratory Manager</p>
 
   - align: right
-    image: Tantioco_pic.jpg
-    content: about_Tantioco.md
+    image: Feldmann_pic.jpeg
+    content: about_Feldmann.md
     image_circular: True # crops the image to make it circular
     more_info: >
-      <p>Toni Tantioco</p>
+      <p>Mac Feldmann</p>
+      <p>READDIE Postbaccalaureate Research Scholar</p>
+
+  - align: left
+    image: Olson_pic.jpg
+    content: about_Olson.md
+    image_circular: True # crops the image to make it circular
+    more_info: >
+      <p>Noah Olson</p>
       <p>Biomedical Research Masters Student</p>
 
-  - align: left
-    image: Lisbon_pic.jpg
-    content: about_Lisbon.md
-    image_circular: True # crops the image to make it circular
-    more_info: >
-      <p>Alayna Lisbon</p>
-      <p>Biomedical Science Masters Student</p>
-
   - align: right
-    image: Lawandos_pic.jpg
-    content: about_Lawandos.md
-    image_circular: True # crops the image to make it circular
-    more_info: >
-      <p>Juliana Lawandos</p>
-      <p>Rotating MCB PhD Student</p>
-
-  - align: left
-    image: Tuli_pic.jpg
-    content: about_Tuli.md
-    image_circular: True # crops the image to make it circular
-    more_info: >
-      <p>Samayeta Tuli</p>
-      <p>Rotating MCB PhD Student</p>
-
-  - align: right
-    image: Molchan_pic.jpeg
-    content: about_Molchan.md
-    image_circular: True # crops the image to make it circular
-    more_info: >
-      <p>Elizabeth Molchan</p>
-      <p>Rotating MCB PhD Student</p>
-
-  - align: left
     image: Arnold_pic.jpeg
     content: about_Arnold.md
     image_circular: True # crops the image to make it circular
@@ -74,7 +50,7 @@ profiles:
       <p>Simmons Arnold</p>
       <p>Wake Forest University Undergraduate</p>
 
-  - align: right
+  - align: left
     image: Nestor_pic.jpeg
     content: about_Nestor.md
     image_circular: True # crops the image to make it circular
@@ -82,3 +58,16 @@ profiles:
       <p>Christina Nestor</p>
       <p>Wake Forest University Undergraduate</p>
 ---
+
+## Rotation Students
+
+- Juliana Lawandos (Fall 2025)
+- Samayeta Tuli (Winter 2025)
+- Elizabeth Molchan (Spring 2026)
+- Lauren Patterson (Fall 2026)
+- Alex Clifford (Spring 2027)
+
+## Lab Alumni
+
+- Toni Tantioco, Biomedical Research Masters Student
+- Alayna Lisbon, Biomedical Science Masters Student
