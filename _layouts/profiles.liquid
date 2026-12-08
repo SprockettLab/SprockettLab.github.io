@@ -32,5 +32,9 @@ layout: page
         </div>
       {% endfor %}
     {% endif %}
+    {% if page.profiles and content != '' %}
+      <hr>
+      <div class="profiles-extra">{{ content }}</div>
+    {% endif %}
   </article>
 </div>
