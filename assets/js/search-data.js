@@ -18,7 +18,7 @@ ninja.data = [{
           },
         },{id: "nav-projects",
           title: "Projects",
-          description: "",
+          description: "How gut microbial communities assemble, transmit between hosts, and change over time.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/projects/";
@@ -118,21 +118,31 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_18/";
-            },},{id: "projects-microbiome-assembly-in-early-life",
-          title: 'Microbiome Assembly in Early Life',
+            },},{id: "projects-early-life-assembly-and-maternal-transmission",
+          title: 'Early-Life Assembly and Maternal Transmission',
           description: "",
           section: "Projects",handler: () => {
               window.location.href = "/projects/1_project/";
-            },},{id: "projects-social-microbiome-transmission",
-          title: 'Social Microbiome Transmission',
+            },},{id: "projects-social-transmission-of-the-microbiome",
+          title: 'Social Transmission of the Microbiome',
           description: "",
           section: "Projects",handler: () => {
               window.location.href = "/projects/2_project/";
-            },},{id: "projects-evolution-in-the-microbiome",
-          title: 'Evolution in the Microbiome',
+            },},{id: "projects-ancient-microbial-partnerships",
+          title: 'Ancient Microbial Partnerships',
           description: "",
           section: "Projects",handler: () => {
               window.location.href = "/projects/3_project/";
+            },},{id: "projects-microplastics-and-the-microbiome",
+          title: 'Microplastics and the Microbiome',
+          description: "",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/4_project/";
+            },},{id: "projects-microbiome-genotype-diet-interactions",
+          title: 'Microbiome-Genotype-Diet Interactions',
+          description: "",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/5_project/";
             },},{
         id: 'social-bluesky',
         title: 'Bluesky',
