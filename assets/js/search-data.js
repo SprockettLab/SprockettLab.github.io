@@ -143,6 +143,11 @@ ninja.data = [{
           description: "",
           section: "Projects",handler: () => {
               window.location.href = "/projects/5_project/";
+            },},{id: "projects-the-vaginal-microbiome-and-women-39-s-health",
+          title: 'The Vaginal Microbiome and Women&amp;#39;s Health',
+          description: "",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/6_project/";
             },},{
         id: 'social-bluesky',
         title: 'Bluesky',
