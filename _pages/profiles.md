@@ -68,7 +68,7 @@ profiles:
 
 ## Rotation Students
 
-- Alex Clifford (Spring 2027)
+- Alex Clifford (Winter 2026)
 - Lauren Patterson (Fall 2026)
 - Elizabeth Molchan (Spring 2026)
 - Samayeta Tuli (Winter 2025)
