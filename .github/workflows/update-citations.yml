@@ -52,14 +52,17 @@ jobs:
           timeout 90 python bin/update_scholar_citations.py
           status=$?
           end_time=$(date)
+          set -e
           if [ $status -eq 0 ]; then
             echo "✅ Citation update succeeded (started at $start_time, ended at $end_time)."
             echo "✅ Citation update succeeded." >> $GITHUB_STEP_SUMMARY
           else
             echo "❌ Citation update script failed with exit code $status (started at $start_time, ended at $end_time)."
             echo "❌ Citation update script failed with exit code $status." >> $GITHUB_STEP_SUMMARY
+            # Fail the run. Swallowing this exit code let the script break
+            # silently for months while every run still reported success.
+            exit $status
           fi
-          set -e
 
       - name: Save new citations.yml hash
         id: after

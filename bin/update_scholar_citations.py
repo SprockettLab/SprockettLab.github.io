@@ -41,7 +41,10 @@ def get_scholar_citations() -> None:
     print(f"Fetching citations for Google Scholar ID: {SCHOLAR_USER_ID}")
     today = datetime.now().strftime("%Y-%m-%d")
 
-    # Check if the output file was already updated today
+    # Check if the output file was already updated today. existing_data is
+    # read again further down, so it must be defined even when the file is
+    # missing or unreadable.
+    existing_data = None
     if os.path.exists(OUTPUT_FILE):
         try:
             with open(OUTPUT_FILE, "r") as f:

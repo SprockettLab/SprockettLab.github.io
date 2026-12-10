@@ -1,16 +1,16 @@
 metadata:
-  last_updated: '2026-08-31'
+  last_updated: '2026-12-10'
 papers:
   2kfaOjwAAAAJ:0EnyYjriUFMC:
-    citations: 47
+    citations: 50
     title: Influential factors of saliva microbiota composition
     year: '2022'
   2kfaOjwAAAAJ:3fE2CSJIrl8C:
-    citations: 16
+    citations: 19
     title: Host genotype links to salivary and gut microbiota by periodontal status
     year: '2023'
   2kfaOjwAAAAJ:4DMP91E08xMC:
-    citations: 4
+    citations: 6
     title: Hackflex library preparation enables low-cost metagenomic profiling
     year: '2024'
   2kfaOjwAAAAJ:5nxA0vEk-isC:
@@ -21,10 +21,6 @@ papers:
     citations: 0
     title: Treatment-Specific Composition of Gut Microbiota Is Associated with Disease Remission in a Pediatric Crohn's Disease Cohort
     year: '2018'
-  2kfaOjwAAAAJ:8k81kl-MbHgC:
-    citations: 1
-    title: Microbiota Assembly, Structure, and Dynamics Among Tsimane Horticulturalists of the Bolivian Amazon
-    year: '2019'
   2kfaOjwAAAAJ:9ZlFYXVOiuMC:
     citations: 1
     title: Quantifying the impact of workshops promoting microbiome data standards and data stewardship
@@ -34,15 +30,19 @@ papers:
     title: Detailed longitudinal sampling of the wound microbiome reveals increased bacterial diversity with antimicrobial treatment and healing
     year: '2013'
   2kfaOjwAAAAJ:KlAtU1dfN6UC:
-    citations: 21
+    citations: 27
     title: "Convergent remodelling of the gut microbiome is associated with host energetic condition over long\u2010distance migration"
     year: '2023'
+  2kfaOjwAAAAJ:L8Ckcad2t8MC:
+    citations: 0
+    title: Community-wide adaptive evolution of gut bacteria during dietary transitions.
+    year: '2026'
   2kfaOjwAAAAJ:LkGwnXOMwfcC:
-    citations: 49
+    citations: 53
     title: Microbiota assembly, structure, and dynamics among Tsimane horticulturalists of the Bolivian Amazon
     year: '2020'
   2kfaOjwAAAAJ:M3ejUd6NZC8C:
-    citations: 3
+    citations: 4
     title: Removal of sequencing adapter contamination improves microbial genome databases
     year: '2024'
   2kfaOjwAAAAJ:MXK_kJrjxJIC:
@@ -50,9 +50,9 @@ papers:
     title: Local adaptation of host-species specific gut microbiota
     year: '2022'
   2kfaOjwAAAAJ:QIV2ME_5wuYC:
-    citations: 4
+    citations: 9
     title: Prehistoric global migration of vanishing gut microbes with humans
-    year: '2025'
+    year: '2026'
   2kfaOjwAAAAJ:Se3iqnhoufwC:
     citations: 0
     title: Circadian input kinases and their homologs in
@@ -62,7 +62,7 @@ papers:
     title: The effect of microbial colonization on the host proteome varies by gastrointestinal location
     year: '2016'
   2kfaOjwAAAAJ:ULOm3_A8WrAC:
-    citations: 27
+    citations: 29
     title: "Home-site advantage for host species\u2013specific gut microbiota"
     year: '2023'
   2kfaOjwAAAAJ:UeHWp8X0CEIC:
@@ -78,11 +78,11 @@ papers:
     title: Mia Jaffe
     year: Unknown Year
   2kfaOjwAAAAJ:WF5omc3nYNoC:
-    citations: 482
+    citations: 520
     title: Role of priority effects in the early-life assembly of the gut microbiota
     year: '2018'
   2kfaOjwAAAAJ:Wp0gIr-vW9MC:
-    citations: 11
+    citations: 13
     title: Recent genetic drift in the co-diversified gut bacterial symbionts of laboratory mice
     year: '2025'
   2kfaOjwAAAAJ:Y0pCki6q_DkC:
@@ -94,11 +94,11 @@ papers:
     title: 'When microbes go missing: Understanding the impact of diversity loss within the gut microbiome'
     year: '2023'
   2kfaOjwAAAAJ:YsMSGLbcyi4C:
-    citations: 56
+    citations: 57
     title: Characterization of the facial microbiome in twins discordant for rosacea
     year: '2018'
   2kfaOjwAAAAJ:Zph67rFs4hoC:
-    citations: 61
+    citations: 71
     title: Widespread extinctions of co-diversified primate gut bacterial symbionts from humans
     year: '2023'
   2kfaOjwAAAAJ:_FxGoFyzp5QC:
@@ -106,7 +106,7 @@ papers:
     title: Strategies for understanding dynamic, personalized profiles of host-derived proteins and microbes from human stool
     year: '2019'
   2kfaOjwAAAAJ:_kc_bZDykSQC:
-    citations: 18
+    citations: 22
     title: "Assessing co\u2010diversification in host\u2010associated microbiomes"
     year: '2023'
   2kfaOjwAAAAJ:aqlVkmm33-oC:
@@ -118,7 +118,7 @@ papers:
     title: The evolution of fungal pectinases in Glycosyl Hydrolase Family 28 and their association with ecological strategy
     year: '2009'
   2kfaOjwAAAAJ:dhFuZR0502QC:
-    citations: 10
+    citations: 12
     title: "Widespread extinctions of co-diversified primate gut bacterial symbionts from humans. Nat Microbiol 8: 1039\u20131050"
     year: '2023'
   2kfaOjwAAAAJ:eQOLeE2rZwMC:
@@ -130,7 +130,7 @@ papers:
     title: 'Microbiomes: Infant chimps crawling with bacteria'
     year: '2021'
   2kfaOjwAAAAJ:mVmsd5A6BfQC:
-    citations: 6
+    citations: 7
     title: A cost and community perspective on the barriers to microbiome data reuse
     year: '2025'
   2kfaOjwAAAAJ:qjMakFHDy7sC:
@@ -138,7 +138,7 @@ papers:
     title: Use of 16S rRNA sequencing and quantitative PCR to correlate venous leg ulcer bacterial bioburden dynamics with wound expansion, antibiotic therapy, and healing
     year: '2015'
   2kfaOjwAAAAJ:qxL8FJ1GzNcC:
-    citations: 45
+    citations: 47
     title: Female behavior drives the formation of distinct social structures in C57BL/6J versus wild-derived outbred mice in field enclosures
     year: '2024'
   2kfaOjwAAAAJ:roLk4NBRz8UC:
@@ -146,7 +146,7 @@ papers:
     title: Patterns and Processes of Community Assembly in the Human Microbiome
     year: '2019'
   2kfaOjwAAAAJ:u-x6o8ySG0sC:
-    citations: 81
+    citations: 85
     title: Evolutionary analysis of glycosyl hydrolase family 28 (GH28) suggests lineage-specific expansions in necrotrophic fungal pathogens
     year: '2011'
   2kfaOjwAAAAJ:u5HHmVD_uO8C:
@@ -154,7 +154,7 @@ papers:
     title: 'Circadian input kinases and their homologs in Cyanobacteria: evolutionary constraints versus architectural diversification'
     year: '2010'
   2kfaOjwAAAAJ:ufrVoPGSRksC:
-    citations: 46
+    citations: 47
     title: "Treatment-specific composition of the gut microbiota is associated with disease remission in a pediatric Crohn\u2019s disease cohort"
     year: '2019'
   2kfaOjwAAAAJ:zYLM7Y9cAGgC:

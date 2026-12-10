@@ -1,3 +1,6 @@
 nbconvert
 pyyaml
 scholarly
+# scholarly still uses the bibtexparser 1.x API (bibtexparser.bibdatabase),
+# which 2.x removed. Without this pin, importing scholarly fails outright.
+bibtexparser<2
