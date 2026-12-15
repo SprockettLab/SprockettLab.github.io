@@ -51,6 +51,13 @@ ninja.data = [{
               handler: () => {
                 window.location.href = "/teaching/";
               },
+            },{id: "dropdown-funding",
+              title: "Funding",
+              description: "",
+              section: "Dropdown",
+              handler: () => {
+                window.location.href = "/funding/";
+              },
             },{id: "dropdown-contact",
               title: "Contact",
               description: "",
@@ -130,7 +137,7 @@ ninja.data = [{
               window.location.href = "/projects/2_project/";
             },},{id: "projects-ancient-microbial-partnerships",
           title: 'Ancient Microbial Partnerships',
-          description: "",
+          description: "Why some gut bacteria stay with their hosts for millions of years.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/3_project/";
             },},{id: "projects-microplastics-and-the-microbiome",
