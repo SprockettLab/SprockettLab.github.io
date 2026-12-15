@@ -5,6 +5,9 @@ title: Team
 description: Current Sprockett Lab Members
 nav: true
 nav_order: 2
+_styles: >
+  .post-description { font-size: 1.5rem; }
+  .profiles-extra h2 { font-size: 1.2rem; }
 
 profiles:
   # if you want to include more than one profile, just replicate the following block
