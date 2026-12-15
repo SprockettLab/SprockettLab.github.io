@@ -17,6 +17,9 @@ children:
   - title: Teaching
     permalink: /teaching/
   - title: divider
+  - title: Funding
+    permalink: /funding/
+  - title: divider
   - title: Contact
     permalink: /contact/
 ---

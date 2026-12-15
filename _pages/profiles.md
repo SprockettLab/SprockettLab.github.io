@@ -65,6 +65,7 @@ profiles:
 
 - Alayna Lisbon, Biomedical Science Masters Student (2026)
 - Toni Tantioco, Biomedical Research Masters Student (2026)
+- Elizabeth Jeffery, [CALIBIR AI Intern](https://school.wakehealth.edu/research/institutes-and-centers/center-for-artificial-intelligence-research/calibir-summer-research-internship) (Summer 2026)
 
 ## Rotation Students
 
