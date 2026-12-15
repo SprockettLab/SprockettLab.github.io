@@ -3,7 +3,7 @@ layout: page
 title: Early-Life Assembly and Maternal Transmission
 description:
 img: assets/img/projects/Vervet_with_baby.jpg
-importance: 1
+importance: 2
 category: microbiome
 related_publications: false
 ---
